@@ -1,0 +1,21 @@
+[submodule "Asset-pricing"]
+	path = Asset-pricing
+	url = https://github.com/Githubpourlesnuls/Asset-pricing.git
+[submodule "Derivatives"]
+	path = Derivatives
+	url = https://github.com/Githubpourlesnuls/Derivatives.git
+[submodule "Fixed Income and Credit Risk"]
+	path = Fixed Income and Credit Risk
+	url = https://github.com/Githubpourlesnuls/Fixed-Income-and-Credit-Risk.git
+[submodule "Sustainability"]
+	path = Sustainability
+	url = https://github.com/Githubpourlesnuls/Sustainability.git
+[submodule "Valuation"]
+	path = Valuation
+	url = https://github.com/Githubpourlesnuls/Valuation.git
+[submodule "real estate"]
+	path = real estate
+	url = https://github.com/Githubpourlesnuls/real-estate.git
+[submodule "FICR"]
+	path = FICR
+	url = https://github.com/Githubpourlesnuls/FICR.git
